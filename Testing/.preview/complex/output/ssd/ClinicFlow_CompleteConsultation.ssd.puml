@@ -1,5 +1,6 @@
 @startuml
 title System Sequence Diagram: CompleteConsultation
+!theme plain
 actor "Clinician" as Actor
 participant "system" as System
 

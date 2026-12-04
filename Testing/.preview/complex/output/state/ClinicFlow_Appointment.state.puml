@@ -1,16 +1,19 @@
 @startuml
 title State Machine: Appointment
+!theme plain
 state Cancelled
 state CheckedIn
 state Completed
 state Confirmed
 state Requested
-state status
 
-[*] --> Requested
-Initial --> Requested : RequestAppointment
+[*] --> Requested : RequestAppointment
 Requested --> Confirmed : ConfirmAppointment
 Confirmed --> CheckedIn : checkIn (CheckIn)
-status --> Cancelled : cancel
+Requested --> Cancelled : cancel
+Confirmed --> Cancelled : cancel
+CheckedIn --> Cancelled : cancel
 CheckedIn --> Completed : complete (CompleteConsultation)
+Cancelled --> [*]
+Completed --> [*]
 @enduml

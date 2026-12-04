@@ -1,3 +1,5 @@
+@puml-header !theme plain
+
 system
     name ClinicFlow
     title [Clinic Scheduling System]

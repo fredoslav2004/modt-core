@@ -1,5 +1,6 @@
 @startuml
 title Sequence Diagram: RequestAppointment
+!theme plain
 actor "Patient" as Actor
 participant "SchedulingService" as SchedulingService
 participant "ReceptionDesk" as ReceptionDesk

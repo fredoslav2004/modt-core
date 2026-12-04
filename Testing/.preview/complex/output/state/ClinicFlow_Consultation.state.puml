@@ -1,10 +1,11 @@
 @startuml
 title State Machine: Consultation
+!theme plain
 state Completed
 state Open
-state status
 
 [*] --> Open
-Initial --> Completed : CompleteConsultation
-status --> Completed : complete
+Open --> Completed : CompleteConsultation
+Open --> Completed : complete
+Completed --> [*]
 @enduml
